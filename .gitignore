@@ -1,0 +1,24 @@
+# Local caches & temporary render outputs
+.cache/
+build/
+out/
+preview/
+preview2/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# Large binary 3D assets & video deliverables (transfer via Google Drive instead of Git)
+*.blend
+*.blend1
+*.blend2
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.zip
+*.7z
+*.rar
+*.exr
+*.hdr
